@@ -1,0 +1,12 @@
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/CMakeFiles/test.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/src/CMakeFiles/dungeon_lib.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/src/CMakeFiles/dungeon_editor.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/src/CMakeFiles/test.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/src/CMakeFiles/edit_cache.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/src/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/tests/CMakeFiles/tests_run.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/tests/CMakeFiles/test.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/tests/CMakeFiles/edit_cache.dir
+/mnt/c/Users/apush/Desktop/lab ООП/lab6_oop/build/tests/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,5 @@
+dragon Bobby 100 100
+bull Bully1 102 101
+frog Froggy 450 450
+bull Bully2 300 300
+frog Klava 301 300

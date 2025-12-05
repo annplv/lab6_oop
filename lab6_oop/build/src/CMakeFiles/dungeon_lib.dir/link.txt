@@ -1,0 +1,2 @@
+/usr/bin/ar qc libdungeon_lib.a CMakeFiles/dungeon_lib.dir/npc.cpp.o CMakeFiles/dungeon_lib.dir/battle.cpp.o CMakeFiles/dungeon_lib.dir/factory.cpp.o CMakeFiles/dungeon_lib.dir/observer.cpp.o CMakeFiles/dungeon_lib.dir/dungeon.cpp.o
+/usr/bin/ranlib libdungeon_lib.a
